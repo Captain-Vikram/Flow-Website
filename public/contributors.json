@@ -2,7 +2,7 @@
   "owner": {
     "avatar_url": "https://avatars.githubusercontent.com/u/98699388?v=4",
     "bio": "AE | Developer. Just a dude building cool things on the internet.",
-    "followers": 330,
+    "followers": 329,
     "html_url": "https://github.com/A-EDev",
     "login": "A-EDev",
     "name": "AE",
@@ -541,9 +541,27 @@
       ]
     },
     {
+      "login": "13v13reddy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/165083892?v=4",
+      "html_url": "https://github.com/13v13reddy",
+      "contributions": 1,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "AdnanSilajdzic",
       "avatar_url": "https://avatars.githubusercontent.com/u/109549154?v=4",
       "html_url": "https://github.com/AdnanSilajdzic",
+      "contributions": 1,
+      "repos": [
+        "android"
+      ]
+    },
+    {
+      "login": "Alenbosh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182499274?v=4",
+      "html_url": "https://github.com/Alenbosh",
       "contributions": 1,
       "repos": [
         "android"
@@ -640,6 +658,15 @@
       ]
     },
     {
+      "login": "erenmalkoc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105520516?v=4",
+      "html_url": "https://github.com/erenmalkoc",
+      "contributions": 1,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "flytothehighest",
       "avatar_url": "https://avatars.githubusercontent.com/u/137701630?v=4",
       "html_url": "https://github.com/flytothehighest",
@@ -670,6 +697,15 @@
       "login": "himepro923",
       "avatar_url": "https://avatars.githubusercontent.com/u/248248182?v=4",
       "html_url": "https://github.com/himepro923",
+      "contributions": 1,
+      "repos": [
+        "android"
+      ]
+    },
+    {
+      "login": "ibrahim-iqbal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41406463?v=4",
+      "html_url": "https://github.com/ibrahim-iqbal",
       "contributions": 1,
       "repos": [
         "android"
