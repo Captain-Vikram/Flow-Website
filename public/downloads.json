@@ -138,7 +138,12 @@
     "tag": "v0.1.0-beta4",
     "version": "0.1.0-beta4"
   },
-  "izzy": null,
+  "izzy": {
+    "version": "3.0.5",
+    "version_code": "20",
+    "apk_url": "https://apt.izzysoft.de/fdroid/repo/io.github.aedev.flow_20.apk",
+    "page_url": "https://apt.izzysoft.de/packages/io.github.aedev.flow"
+  },
   "extension": {
     "assets": [
       {
@@ -162,15 +167,15 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3010.apk",
-        "size": 20216476,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3010.apk"
+        "name": "flow-nightly-3036.apk",
+        "size": 20305096,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3036.apk"
       },
       "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "bcddece",
-      "created": "2026-12-02T20:36:01Z",
+      "commit": "7b24be1",
+      "created": "2026-12-03T22:45:51Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3010
+      "run": 3036
     },
     "desktop": {
       "created": "2026-12-03T12:27:58Z",
