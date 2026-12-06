@@ -167,75 +167,75 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3160.apk",
-        "size": 20530520,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3160.apk"
+        "name": "flow-nightly-3166.apk",
+        "size": 20533468,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3166.apk"
       },
       "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "5012ea5",
-      "created": "2026-12-06T13:49:11Z",
+      "commit": "b98789c",
+      "created": "2026-12-06T16:22:38Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3160
+      "run": 3166
     },
     "desktop": {
-      "created": "2026-12-05T22:29:24Z",
-      "run_url": "https://github.com/Flow-Tube/Flow-Desktop/actions/runs/47577168373",
-      "commit": "4d77069",
+      "created": "2026-12-06T20:43:15Z",
+      "run_url": "https://github.com/Flow-Tube/Flow-Desktop/actions/runs/47699378093",
+      "commit": "2874fe1",
       "artifacts": [
         {
-          "name": "nightly-macos-arm64-1994",
-          "size": 49283599,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-macos-arm64-1994.zip"
+          "name": "nightly-windows-arm64-2002",
+          "size": 40896546,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-windows-arm64-2002.zip"
         },
         {
-          "name": "nightly-windows-x64-1994",
-          "size": 44332282,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-windows-x64-1994.zip"
+          "name": "nightly-macos-x64-2002",
+          "size": 54032028,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-macos-x64-2002.zip"
         },
         {
-          "name": "nightly-linux-arm64-appimage-1994",
-          "size": 178455836,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-linux-arm64-appimage-1994.zip"
+          "name": "nightly-signatures-2002",
+          "size": 5686,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-signatures-2002.zip"
         },
         {
-          "name": "nightly-windows-arm64-1994",
-          "size": 40993585,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-windows-arm64-1994.zip"
+          "name": "nightly-macos-arm64-2002",
+          "size": 48957543,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-macos-arm64-2002.zip"
         },
         {
-          "name": "Flow-nightly-linux-x64-flatpak-1994",
-          "size": 36404467,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/Flow-nightly-linux-x64-flatpak-1994.zip"
+          "name": "nightly-linux-x64-appimage-2002",
+          "size": 188637315,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-linux-x64-appimage-2002.zip"
         },
         {
-          "name": "nightly-linux-x64-appimage-1994",
-          "size": 188637028,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-linux-x64-appimage-1994.zip"
+          "name": "nightly-windows-x64-2002",
+          "size": 44594275,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-windows-x64-2002.zip"
         },
         {
-          "name": "nightly-signatures-1994",
-          "size": 5679,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-signatures-1994.zip"
+          "name": "nightly-linux-arm64-appimage-2002",
+          "size": 178563137,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-linux-arm64-appimage-2002.zip"
         },
         {
-          "name": "nightly-macos-x64-1994",
-          "size": 54317992,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-macos-x64-1994.zip"
+          "name": "Flow-nightly-linux-x64-flatpak-2002",
+          "size": 36409502,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/Flow-nightly-linux-x64-flatpak-2002.zip"
         },
         {
-          "name": "nightly-linux-x64-1994",
-          "size": 62364193,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-linux-x64-1994.zip"
-        },
-        {
-          "name": "nightly-linux-arm64-1994",
-          "size": 59073000,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/nightly-linux-arm64-1994.zip"
-        },
-        {
-          "name": "flatpak-sources-1994",
+          "name": "flatpak-sources-2002",
           "size": 141235,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47577168373/flatpak-sources-1994.zip"
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/flatpak-sources-2002.zip"
+        },
+        {
+          "name": "nightly-linux-arm64-2002",
+          "size": 59372303,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-linux-arm64-2002.zip"
+        },
+        {
+          "name": "nightly-linux-x64-2002",
+          "size": 62382225,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/47699378093/nightly-linux-x64-2002.zip"
         }
       ]
     }
