@@ -244,6 +244,15 @@
       ]
     },
     {
+      "login": "mvanhorn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/455140?v=4",
+      "html_url": "https://github.com/mvanhorn",
+      "contributions": 6,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "SilentCoderHere",
       "avatar_url": "https://avatars.githubusercontent.com/u/142191827?v=4",
       "html_url": "https://github.com/SilentCoderHere",
@@ -256,15 +265,6 @@
       "login": "Dyxux",
       "avatar_url": "https://avatars.githubusercontent.com/u/197527666?v=4",
       "html_url": "https://github.com/Dyxux",
-      "contributions": 5,
-      "repos": [
-        "android"
-      ]
-    },
-    {
-      "login": "mvanhorn",
-      "avatar_url": "https://avatars.githubusercontent.com/u/455140?v=4",
-      "html_url": "https://github.com/mvanhorn",
       "contributions": 5,
       "repos": [
         "android"
