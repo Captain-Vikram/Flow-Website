@@ -2,7 +2,7 @@
   "owner": {
     "avatar_url": "https://avatars.githubusercontent.com/u/98699388?v=4",
     "bio": "AE | Developer. Just a dude building cool things on the internet.",
-    "followers": 337,
+    "followers": 338,
     "html_url": "https://github.com/A-EDev",
     "login": "A-EDev",
     "name": "AE",
@@ -424,6 +424,15 @@
       ]
     },
     {
+      "login": "manish0467",
+      "avatar_url": "https://avatars.githubusercontent.com/u/252238345?v=4",
+      "html_url": "https://github.com/manish0467",
+      "contributions": 2,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "mrmazay",
       "avatar_url": "https://avatars.githubusercontent.com/u/4014044?v=4",
       "html_url": "https://github.com/mrmazay",
@@ -748,6 +757,15 @@
       ]
     },
     {
+      "login": "longorangecat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/309057241?v=4",
+      "html_url": "https://github.com/longorangecat",
+      "contributions": 1,
+      "repos": [
+        "desktop"
+      ]
+    },
+    {
       "login": "MaicolJMO",
       "avatar_url": "https://avatars.githubusercontent.com/u/135661569?v=4",
       "html_url": "https://github.com/MaicolJMO",
@@ -916,6 +934,15 @@
       "contributions": 1,
       "repos": [
         "android"
+      ]
+    },
+    {
+      "login": "yomisimie",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5380812?v=4",
+      "html_url": "https://github.com/yomisimie",
+      "contributions": 1,
+      "repos": [
+        "desktop"
       ]
     },
     {
