@@ -231,11 +231,6 @@
           "name": "nightly-windows-arm64-2083",
           "size": 41049373,
           "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/48367611843/nightly-windows-arm64-2083.zip"
-        },
-        {
-          "name": "flatpak-sources-2083",
-          "size": 141235,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/48367611843/flatpak-sources-2083.zip"
         }
       ]
     }
