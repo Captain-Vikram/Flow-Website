@@ -111,7 +111,7 @@
       "login": "AmyJeanes",
       "avatar_url": "https://avatars.githubusercontent.com/u/2363642?v=4",
       "html_url": "https://github.com/AmyJeanes",
-      "contributions": 33,
+      "contributions": 34,
       "repos": [
         "android",
         "desktop"
@@ -550,6 +550,24 @@
       ]
     },
     {
+      "login": "yomisimie",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5380812?v=4",
+      "html_url": "https://github.com/yomisimie",
+      "contributions": 2,
+      "repos": [
+        "desktop"
+      ]
+    },
+    {
+      "login": "0xC4T-burn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/86534739?v=4",
+      "html_url": "https://github.com/0xC4T-burn",
+      "contributions": 1,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "13v13reddy",
       "avatar_url": "https://avatars.githubusercontent.com/u/165083892?v=4",
       "html_url": "https://github.com/13v13reddy",
@@ -676,18 +694,18 @@
       ]
     },
     {
-      "login": "flytothehighest",
-      "avatar_url": "https://avatars.githubusercontent.com/u/137701630?v=4",
-      "html_url": "https://github.com/flytothehighest",
+      "login": "Figim",
+      "avatar_url": "https://avatars.githubusercontent.com/u/188763437?v=4",
+      "html_url": "https://github.com/Figim",
       "contributions": 1,
       "repos": [
-        "android"
+        "desktop"
       ]
     },
     {
-      "login": "Gato-Chamuscador",
-      "avatar_url": "https://avatars.githubusercontent.com/u/86534739?v=4",
-      "html_url": "https://github.com/Gato-Chamuscador",
+      "login": "flytothehighest",
+      "avatar_url": "https://avatars.githubusercontent.com/u/137701630?v=4",
+      "html_url": "https://github.com/flytothehighest",
       "contributions": 1,
       "repos": [
         "android"
@@ -934,15 +952,6 @@
       "contributions": 1,
       "repos": [
         "android"
-      ]
-    },
-    {
-      "login": "yomisimie",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5380812?v=4",
-      "html_url": "https://github.com/yomisimie",
-      "contributions": 1,
-      "repos": [
-        "desktop"
       ]
     },
     {
