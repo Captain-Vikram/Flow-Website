@@ -162,15 +162,15 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3476.apk",
-        "size": 22715339,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3476.apk"
+        "name": "flow-nightly-3511.apk",
+        "size": 22754747,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3511.apk"
       },
       "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "52635bf",
-      "created": "2026-12-17T21:22:39Z",
+      "commit": "7f8999c",
+      "created": "2026-12-18T11:01:50Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3476
+      "run": 3511
     },
     "desktop": {
       "created": "2026-12-17T15:49:58Z",
