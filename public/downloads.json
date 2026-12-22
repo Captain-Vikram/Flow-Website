@@ -233,11 +233,6 @@
           "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/50803646004/nightly-macos-arm64-2410.zip"
         },
         {
-          "name": "flatpak-sources-2410",
-          "size": 141235,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/50803646004/flatpak-sources-2410.zip"
-        },
-        {
           "name": "nightly-linux-x64-appimage-2410",
           "size": 191354415,
           "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/50803646004/nightly-linux-x64-appimage-2410.zip"
