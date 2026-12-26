@@ -325,6 +325,15 @@
       ]
     },
     {
+      "login": "ArthyDeveloper",
+      "avatar_url": "https://avatars.githubusercontent.com/u/84215368?v=4",
+      "html_url": "https://github.com/ArthyDeveloper",
+      "contributions": 3,
+      "repos": [
+        "android"
+      ]
+    },
+    {
       "login": "CunaOcalCat",
       "avatar_url": "https://avatars.githubusercontent.com/u/100499455?v=4",
       "html_url": "https://github.com/CunaOcalCat",
@@ -365,15 +374,6 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/153442159?v=4",
       "html_url": "https://github.com/TFQ0",
       "contributions": 3,
-      "repos": [
-        "android"
-      ]
-    },
-    {
-      "login": "ArthyDeveloper",
-      "avatar_url": "https://avatars.githubusercontent.com/u/84215368?v=4",
-      "html_url": "https://github.com/ArthyDeveloper",
-      "contributions": 2,
       "repos": [
         "android"
       ]
