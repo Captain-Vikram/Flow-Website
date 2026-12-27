@@ -167,15 +167,15 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3691.apk",
-        "size": 23075854,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3691.apk"
+        "name": "flow-nightly-3695.apk",
+        "size": 23076290,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3695.apk"
       },
       "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "5939851",
-      "created": "2026-12-27T00:15:20Z",
+      "commit": "600c0e4",
+      "created": "2026-12-27T21:10:04Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3691
+      "run": 3695
     },
     "desktop": {
       "created": "2026-12-26T18:28:48Z",
@@ -211,11 +211,6 @@
           "name": "nightly-linux-arm64-2421",
           "size": 68784558,
           "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/51989956051/nightly-linux-arm64-2421.zip"
-        },
-        {
-          "name": "flatpak-sources-2421",
-          "size": 141235,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/51989956051/flatpak-sources-2421.zip"
         },
         {
           "name": "nightly-linux-arm64-appimage-2421",
