@@ -5,50 +5,71 @@
         "abi": "arm64-v8a",
         "flavor": "github",
         "name": "flow-arm64-v8a.apk",
-        "size": 27968548,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow-arm64-v8a.apk"
+        "size": 23891773,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-arm64-v8a.apk"
       },
       {
         "abi": "armeabi-v7a",
         "flavor": "github",
         "name": "flow-armeabi-v7a.apk",
-        "size": 26951314,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow-armeabi-v7a.apk"
+        "size": 23890345,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-armeabi-v7a.apk"
+      },
+      {
+        "abi": "arm64-v8a",
+        "flavor": "github",
+        "name": "flow-auth-arm64-v8a.apk",
+        "size": 24141005,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-auth-arm64-v8a.apk"
+      },
+      {
+        "abi": "armeabi-v7a",
+        "flavor": "github",
+        "name": "flow-auth-armeabi-v7a.apk",
+        "size": 24139577,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-auth-armeabi-v7a.apk"
+      },
+      {
+        "abi": "universal",
+        "flavor": "github",
+        "name": "flow-auth.apk",
+        "size": 24436958,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-auth.apk"
       },
       {
         "abi": "arm64-v8a",
         "flavor": "foss",
         "name": "flow-foss-arm64-v8a.apk",
-        "size": 27815432,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow-foss-arm64-v8a.apk"
+        "size": 23755137,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-foss-arm64-v8a.apk"
       },
       {
         "abi": "armeabi-v7a",
         "flavor": "foss",
         "name": "flow-foss-armeabi-v7a.apk",
-        "size": 26798198,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow-foss-armeabi-v7a.apk"
+        "size": 23753709,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-foss-armeabi-v7a.apk"
       },
       {
         "abi": "universal",
         "flavor": "foss",
         "name": "flow-foss.apk",
-        "size": 35975935,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow-foss.apk"
+        "size": 24051090,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow-foss.apk"
       },
       {
         "abi": "universal",
         "flavor": "github",
         "name": "flow.apk",
-        "size": 36129051,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/flow.apk"
+        "size": 24187726,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/flow.apk"
       }
     ],
-    "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/v3.0.5/checksums.txt",
-    "published": "2026-11-16T21:08:47Z",
-    "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/v3.0.5",
-    "tag": "v3.0.5",
-    "version": "3.0.5"
+    "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/v3.1.0/checksums.txt",
+    "published": "2026-12-31T00:46:21Z",
+    "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/v3.1.0",
+    "tag": "v3.1.0",
+    "version": "3.1.0"
   },
   "desktop": {
     "assets": [
@@ -167,85 +188,85 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3839.apk",
-        "size": 24155654,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3839.apk"
+        "name": "flow-nightly-3862.apk",
+        "size": 24203250,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3862.apk"
       },
-      "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "d1959e6",
-      "created": "2026-12-30T16:25:53Z",
+      "checksums_url": null,
+      "commit": "29d8ebc",
+      "created": "2026-12-30T23:49:59Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3839
+      "run": 3862
     },
     "desktop": {
-      "created": "2026-12-30T12:44:42Z",
-      "run_url": "https://github.com/Flow-Tube/Flow-Desktop/actions/runs/52752645647",
-      "commit": "cdd3934",
+      "created": "2026-12-30T22:10:32Z",
+      "run_url": "https://github.com/Flow-Tube/Flow-Desktop/actions/runs/52850284257",
+      "commit": "55b661b",
       "artifacts": [
         {
-          "name": "nightly-signatures-2502",
-          "size": 67831289,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-signatures-2502.zip"
+          "name": "nightly-signatures-2525",
+          "size": 68263677,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-signatures-2525.zip"
         },
         {
-          "name": "nightly-macos-x64-2502",
-          "size": 59271899,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-macos-x64-2502.zip"
+          "name": "Flow-nightly-linux-x64-flatpak-2525",
+          "size": 36987217,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/Flow-nightly-linux-x64-flatpak-2525.zip"
         },
         {
-          "name": "crash-symbols-windows-arm64-2502",
-          "size": 31071120,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/crash-symbols-windows-arm64-2502.zip"
+          "name": "nightly-macos-arm64-2525",
+          "size": 53970415,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-macos-arm64-2525.zip"
         },
         {
-          "name": "nightly-linux-arm64-2502",
-          "size": 68768853,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-linux-arm64-2502.zip"
+          "name": "nightly-macos-x64-2525",
+          "size": 59337762,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-macos-x64-2525.zip"
         },
         {
-          "name": "crash-symbols-windows-x64-2502",
-          "size": 32182570,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/crash-symbols-windows-x64-2502.zip"
+          "name": "crash-symbols-windows-arm64-2525",
+          "size": 31127655,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/crash-symbols-windows-arm64-2525.zip"
         },
         {
-          "name": "nightly-linux-x64-appimage-2502",
-          "size": 190761581,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-linux-x64-appimage-2502.zip"
+          "name": "nightly-windows-arm64-2525",
+          "size": 42369586,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-windows-arm64-2525.zip"
         },
         {
-          "name": "flatpak-sources-2502",
+          "name": "nightly-windows-x64-2525",
+          "size": 45322647,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-windows-x64-2525.zip"
+        },
+        {
+          "name": "nightly-linux-x64-appimage-2525",
+          "size": 190978438,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-linux-x64-appimage-2525.zip"
+        },
+        {
+          "name": "crash-symbols-windows-x64-2525",
+          "size": 32257923,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/crash-symbols-windows-x64-2525.zip"
+        },
+        {
+          "name": "nightly-linux-arm64-2525",
+          "size": 69092219,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-linux-arm64-2525.zip"
+        },
+        {
+          "name": "nightly-linux-arm64-appimage-2525",
+          "size": 183036285,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-linux-arm64-appimage-2525.zip"
+        },
+        {
+          "name": "nightly-linux-x64-2525",
+          "size": 67424762,
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/nightly-linux-x64-2525.zip"
+        },
+        {
+          "name": "flatpak-sources-2525",
           "size": 138899,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/flatpak-sources-2502.zip"
-        },
-        {
-          "name": "nightly-windows-arm64-2502",
-          "size": 42270213,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-windows-arm64-2502.zip"
-        },
-        {
-          "name": "nightly-windows-x64-2502",
-          "size": 45208651,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-windows-x64-2502.zip"
-        },
-        {
-          "name": "nightly-macos-arm64-2502",
-          "size": 53931467,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-macos-arm64-2502.zip"
-        },
-        {
-          "name": "nightly-linux-arm64-appimage-2502",
-          "size": 182920158,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-linux-arm64-appimage-2502.zip"
-        },
-        {
-          "name": "nightly-linux-x64-2502",
-          "size": 66878759,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/nightly-linux-x64-2502.zip"
-        },
-        {
-          "name": "Flow-nightly-linux-x64-flatpak-2502",
-          "size": 36961341,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52752645647/Flow-nightly-linux-x64-flatpak-2502.zip"
+          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52850284257/flatpak-sources-2525.zip"
         }
       ]
     }
