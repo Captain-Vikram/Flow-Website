@@ -188,15 +188,15 @@
   "nightly": {
     "android": {
       "apk": {
-        "name": "flow-nightly-3891.apk",
-        "size": 24237811,
-        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3891.apk"
+        "name": "flow-nightly-3895.apk",
+        "size": 24242135,
+        "url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/flow-nightly-3895.apk"
       },
       "checksums_url": "https://github.com/Flow-Tube/Flow/releases/download/nightly/checksums.txt",
-      "commit": "51b86db",
-      "created": "2026-12-31T15:54:31Z",
+      "commit": "b3a6e88",
+      "created": "2027-01-01T16:11:59Z",
       "release_url": "https://github.com/Flow-Tube/Flow/releases/tag/nightly",
-      "run": 3891
+      "run": 3895
     },
     "desktop": {
       "created": "2026-12-31T15:43:00Z",
@@ -237,11 +237,6 @@
           "name": "nightly-macos-x64-2547",
           "size": 58897922,
           "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52992882929/nightly-macos-x64-2547.zip"
-        },
-        {
-          "name": "flatpak-sources-2547",
-          "size": 138899,
-          "url": "https://nightly.link/Flow-Tube/Flow-Desktop/actions/runs/52992882929/flatpak-sources-2547.zip"
         },
         {
           "name": "crash-symbols-windows-arm64-2547",
